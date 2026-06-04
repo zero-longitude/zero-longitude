@@ -1,6 +1,5 @@
 ## Hi!
 
-I'm a UC Berkeley student studying cs, cogsci, and linguistics. 
 <!--
 **zero-longitude/zero-longitude** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
